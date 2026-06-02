@@ -8,8 +8,6 @@ I prefer building things over collecting certificates.
 
 I spend time around infra, AI agents, and whatever ideas get stuck in my head until I build them.
 
-Most of my learning comes from shipping, reverse engineering, and figuring things out by breaking them first, then improving them through experimentation.
-
 I don’t like black-box software. If I use something, I often end up rebuilding a version of it to understand how it works.
 
 If you're working on something interesting open source or hackathon-related — feel free to reach out.
