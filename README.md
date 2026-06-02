@@ -1,16 +1,17 @@
 ## Hi there! <img src="https://emojis.slackmojis.com/emojis/images/1536351075/4594/blob-wave.gif" width="25"/>
 
-I'm Kabshah. Great to have you here:)
+I'm Kabshah — great to have you here :)
 
 ---
+### whoami
 
-I prefer building things over collecting certificates.
+• I prefer building things over collecting certificates.
 
-I spend time around infra, AI agents, and whatever ideas get stuck in my head until I build them.
+• I spend time around infra, AI agents, and whatever ideas get stuck in my head until I build them.
 
-I don’t like black-box software. If I use something, I often end up rebuilding a version of it to understand how it works.
+• I don’t like black-box software. If I use something, I often end up rebuilding a version of it to understand how it works.
 
-Hackathons, open source, or ideas worth building — let’s connect.
+> Hackathons, open source, or ideas worth building — let’s connect.
 
 ---
 
