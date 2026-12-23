@@ -18,5 +18,4 @@ Great to have you here :)
 ### Find me on
 
 <a href="mailto:iamkabshah@gmail.com"><img alt="Email" src="https://img.shields.io/badge/Email-D14836.svg?&style=for-the-badge&logo=gmail&logoColor=white" /></a>
-<a href="https://x.com/cupshah"><img alt="X" src="https://img.shields.io/badge/X-000000.svg?&style=for-the-badge&logo=x&logoColor=white" /></a>
 <a href="https://wa.me/923352277929"><img alt="WhatsApp" src="https://img.shields.io/badge/WhatsApp-25D366.svg?&style=for-the-badge&logo=whatsapp&logoColor=white" /></a>
